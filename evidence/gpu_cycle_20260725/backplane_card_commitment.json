@@ -1,0 +1,14 @@
+{
+  "adapter_artifact_sha256": "87924511f462201e947608dfa3313c0833b87a3e687a4f12e1d7a9fce088be64",
+  "backplane_git_commit": "994edeb2817cde0e3c45e93f7ea38dc7aee991cf",
+  "candidate_artifact_sha256": "a93cb749a572c53f48ba387f163162ad717064eb5ae9b186f0346a228f15d361",
+  "card_id": "semantic.global-anchor-v1",
+  "config_sha256": "555ef632abe83fa53c9e9e7cd5ec0881993f4cd3860693ca24559f0f2af7b279",
+  "foundry_decision_sha256": "52fd2a500186abd6ca4e9ced2a9991cd4a03a3867cade82b030aff1f272c6310",
+  "operator_term_sha256": "794a8cd7ea11ba04c5a5780b5c66bf746ee5ee8b459ca6548824b855479d2fea",
+  "package_sha256": "ca52fe635195b2648c3511080146b8fe990340a84ce78447da21e5ef0179b7f2",
+  "publication_boundary": "The signed package, local adapter, system prompt, and operator term remain private; this file publishes their commitments only.",
+  "schema_version": "1.0",
+  "signer_fingerprint": "2ae58a66214977561081762bf8886381288d934c39c4a1b5e668bfdb5c18865a",
+  "system_prompt_sha256": "87cdfe504f1213f9ad82ba4adade462763967c106775fc5cb4f226a849d93d70"
+}

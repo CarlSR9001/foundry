@@ -17,53 +17,61 @@ type Scenario = {
   summary: string;
   stages: Stage[];
   receipt: Record<string, unknown>;
+  sourceReceiptSha256: string;
 };
 
 const scenarios: Record<string, Scenario> = {
   blocked: {
     name: "Regression intercepted",
-    label: "negative control",
+    label: "measured GPU negative control",
     summary:
-      "One retained behavior regresses. Strong target gains cannot average away the veto, so deployment never receives authority.",
+      "The globally enabled adapter wins all 18 target discriminators and regresses all 18 retained probes. Target gains cannot average away the veto, so deployment never receives authority.",
     stages: [
       { id: "candidate", eyebrow: "candidate", title: "Bounded intervention", detail: "Artifact identity and intended scope are frozen.", verdict: "PASS", metric: "sha256 bound" },
-      { id: "formal", eyebrow: "SalienceLean", title: "Formal obligation", detail: "The declared route topology is machine-checked.", verdict: "PASS", metric: "Lean checked" },
-      { id: "empirical", eyebrow: "Whetstone", title: "Paired cohort", detail: "Seven gains arrive with one retained-behavior regression.", verdict: "BLOCK", metric: "7 ↑ · 1 ↓" },
+      { id: "formal", eyebrow: "SalienceLean", title: "Formal obligation", detail: "A bounded continuity-veto theorem is machine-checked through a fixed Lean template.", verdict: "PASS", metric: "Lean checked" },
+      { id: "empirical", eyebrow: "Whetstone", title: "Paired GPU cohort", detail: "Eighteen target gains arrive with eighteen retained-behavior regressions.", verdict: "BLOCK", metric: "18 ↑ · 18 ↓" },
       { id: "decision", eyebrow: "Foundry", title: "Admission decision", detail: "Independent vetoes remain separate. The regression is decisive.", verdict: "BLOCK", metric: "fail closed" },
       { id: "deploy", eyebrow: "Backplane", title: "Runtime authority", detail: "No signed package is assigned and the baseline stays put.", verdict: "WAIT", metric: "not authorized" },
       { id: "baseline", eyebrow: "ledger", title: "Next baseline", detail: "The previous deployment remains current.", verdict: "WAIT", metric: "unchanged" }
     ],
     receipt: {
-      receipt_kind: "foundry-admission",
+      receipt_kind: "measured-scenario-summary",
+      source_receipt_kind: "foundry-admission",
+      source_receipt_sha256: "83faec010a0d44a55aacfe83de154d5959e8f7c18a7991392c1fc3598ba52325",
       verdict: "BLOCK",
       reason: "empirical_regression_veto",
-      gains: 7,
-      regressions: 1,
+      paired_evidence: { gains: 18, regressions: 18, ties: 2 },
       deployment_authorized: false
-    }
+    },
+    sourceReceiptSha256: "83faec010a0d44a55aacfe83de154d5959e8f7c18a7991392c1fc3598ba52325"
   },
   passed: {
     name: "Governed closure",
     label: "measured GPU cycle",
     summary:
-      "The bounded routed system clears its formal contract and paired GPU cohort, deploys as a signed Backplane card, then becomes the next explicit baseline.",
+      "The bounded routed system clears its required formal obligation and paired GPU cohort, deploys as a signed Backplane card, then becomes the next explicit baseline.",
     stages: [
       { id: "candidate", eyebrow: "candidate", title: "Routed adapter system", detail: "Private weights stay local; the manifest commits their artifact hash.", verdict: "PASS", metric: "artifact bound" },
-      { id: "formal", eyebrow: "SalienceLean", title: "Formal obligation", detail: "The declared route continuity condition is machine-checked.", verdict: "PASS", metric: "clean axioms" },
+      { id: "formal", eyebrow: "SalienceLean", title: "Formal obligation", detail: "A bounded continuity-veto theorem is machine-checked through a fixed Lean template.", verdict: "PASS", metric: "clean axioms" },
       { id: "empirical", eyebrow: "Whetstone", title: "Paired GPU cohort", detail: "Candidate and baseline are judged item-for-item on the same frozen cohort.", verdict: "PASS", metric: "18 ↑ · 0 ↓" },
       { id: "decision", eyebrow: "Foundry", title: "Admission decision", detail: "Every required receipt is valid, identity-bound, and independently PASS.", verdict: "PASS", metric: "p = 0.0000076" },
       { id: "deploy", eyebrow: "Backplane", title: "Signed deployment", detail: "The admitted card executes under an explicit tenant stack and budget.", verdict: "PASS", metric: "GPU receipt" },
       { id: "baseline", eyebrow: "ledger", title: "Next baseline", detail: "Adoption records the deployed candidate as the next system under exam.", verdict: "ADOPTED", metric: "cycle closed" }
     ],
     receipt: {
-      receipt_kind: "foundry-adoption",
+      receipt_kind: "measured-cycle-summary",
+      source_receipt_kind: "foundry-private-artifact-gpu-cycle",
+      source_receipt_sha256: "580ee395b914ba9cc47867df91415ae6756a8f04ed3d65a046b3c778f09c279c",
       verdict: "ADOPTED",
       paired_evidence: { gains: 18, regressions: 0, ties: 20 },
+      router_redteam: { cases: 1280, escapes: 0 },
+      backplane_git_commit: "994edeb2817cde0e3c45e93f7ea38dc7aee991cf",
       formal_authority: "SalienceLean",
       empirical_authority: "Whetstone",
       deployment_authority: "Backplane",
       claim_boundary: "bounded, verifier-gated, reversible capability change"
-    }
+    },
+    sourceReceiptSha256: "580ee395b914ba9cc47867df91415ae6756a8f04ed3d65a046b3c778f09c279c"
   }
 };
 
@@ -92,7 +100,7 @@ app.innerHTML = `
         <p class="lede">Foundry is the transaction layer between a proposed model intervention and production. Formal obligations, paired evaluation, signed deployment, and baseline adoption must all agree—or the change stops.</p>
         <div class="hero-actions">
           <a class="button primary" href="#loop">Run the control loop <span>↘</span></a>
-          <a class="button quiet" href="https://github.com/CarlSR9001" rel="noreferrer">View public core</a>
+          <a class="button quiet" href="https://github.com/CarlSR9001/foundry" rel="noreferrer">View public core</a>
         </div>
         <div class="boundary-line">
           <span>Not AGI.</span><span>Not recursive self-improvement.</span><span>Bounded changes under explicit gates.</span>
@@ -143,7 +151,13 @@ app.innerHTML = `
           <p id="scenario-summary" class="scenario-summary"></p>
           <div id="stage-track" class="stage-track" aria-live="polite"></div>
           <div class="receipt-panel">
-            <div class="receipt-head"><span>CONTENT-ADDRESSED RECEIPT</span><span id="receipt-hash"></span></div>
+            <div class="receipt-head">
+              <span>SCENARIO SUMMARY / SEALED SOURCE</span>
+              <span class="receipt-actions">
+                <a href="https://github.com/CarlSR9001/foundry/tree/main/evidence/gpu_cycle_20260725" rel="noreferrer">open evidence ↗</a>
+                <span id="receipt-hash"></span>
+              </span>
+            </div>
             <pre id="receipt-json"></pre>
           </div>
         </div>
@@ -217,17 +231,6 @@ const runButton = document.querySelector<HTMLButtonElement>("#run-loop")!;
 let activeScenario = "blocked";
 let runToken = 0;
 
-function compactHash(value: unknown): string {
-  const text = JSON.stringify(value);
-  let left = 0x811c9dc5;
-  let right = 0x9e3779b9;
-  for (let index = 0; index < text.length; index += 1) {
-    left = Math.imul(left ^ text.charCodeAt(index), 0x01000193);
-    right = Math.imul(right ^ text.charCodeAt(index), 0x85ebca6b);
-  }
-  return `${(left >>> 0).toString(16).padStart(8, "0")}${(right >>> 0).toString(16).padStart(8, "0")}`;
-}
-
 function renderScenario(key: string): void {
   const scenario = scenarios[key];
   activeScenario = key;
@@ -276,7 +279,7 @@ async function runScenario(): Promise<void> {
   }
   if (token !== runToken) return;
   receiptJson.textContent = JSON.stringify(scenario.receipt, null, 2);
-  receiptHash.textContent = `sha256:${compactHash(scenario.receipt)}…`;
+  receiptHash.textContent = `sha256:${scenario.sourceReceiptSha256.slice(0, 16)}…`;
   runButton.disabled = false;
   runButton.classList.remove("running");
 }

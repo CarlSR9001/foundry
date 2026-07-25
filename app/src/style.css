@@ -109,6 +109,9 @@ h1 em { color: var(--green); font-style: normal; font-weight: 400; }
 .stage:last-child .stage-line { display: none; }
 .receipt-panel { margin-top: 14px; border: 1px solid var(--line); background: #050b09; }
 .receipt-head { display: flex; justify-content: space-between; gap: 16px; padding: 11px 14px; border-bottom: 1px solid var(--line); color: #70847d; font: 400 9px/1 "Cascadia Mono", "Consolas", monospace; letter-spacing: .1em; }
+.receipt-actions { display: flex; gap: 16px; }
+.receipt-actions a { color: var(--green); }
+.receipt-actions a:hover { color: var(--ink); }
 .receipt-panel pre { min-height: 180px; max-height: 310px; overflow: auto; margin: 0; padding: 18px; color: #a8c8bc; font: 400 11px/1.6 "Cascadia Mono", "Consolas", monospace; white-space: pre-wrap; }
 
 .stack { padding-block: 128px; }

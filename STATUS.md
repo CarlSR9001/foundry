@@ -13,6 +13,7 @@
 | CLI and HTTP service | Implemented |
 | Product site | Implemented |
 | Unit and HTTP tests | Passing locally |
+| Local GPU closure cycle | PASS and ADOPTED on 2026-07-25 |
 
 ## Evidence classes
 
@@ -24,6 +25,11 @@
 - A GPU cycle is not called closed until Whetstone reports zero regressions,
   Foundry issues `PASS`, Backplane executes the admitted card with GPU evidence,
   and the adoption receipt names that candidate as the next baseline.
+- `evidence/gpu_cycle_20260725/` now meets that boundary: the global weight-only
+  negative control produced 18 gains / 18 regressions and was blocked; the
+  strict typed-envelope system produced 18 gains / 0 regressions, passed a
+  1,280-case router attack corpus with zero escapes, executed on a local RTX
+  5060, and was adopted as `semantic.global-anchor-secure-v1`.
 
 ## Known boundary
 

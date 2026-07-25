@@ -1,0 +1,67 @@
+{
+  "authority_boundary": {
+    "backplane": "is not authorized until this receipt is PASS",
+    "foundry": "combines vetoes; it does not manufacture either verdict",
+    "saliencelean": "proves only the declared formal obligations",
+    "whetstone": "judges only the declared paired evaluation cohort"
+  },
+  "candidate": {
+    "artifact_distribution": "local-private",
+    "artifact_sha256": "87924511f462201e947608dfa3313c0833b87a3e687a4f12e1d7a9fce088be64",
+    "baseline_id": "fastcontext.base.frozen-v0",
+    "candidate_id": "semantic.global-anchor-weight-only-v1",
+    "claim_boundary": "This negative control tests globally enabled weight behavior on one frozen 38-item local cohort; it is not a general model-capability claim.",
+    "evaluation_cohort_sha256": "64045921b13dadd83d68132df35fccfc18556254e2e0b50a8f38953bae354b05",
+    "intended_scope": "Enable the private semantic operator as a globally active adapter.",
+    "intervention_class": "adapter",
+    "required_formal_obligations": [
+      "continuity-veto"
+    ],
+    "schema_version": "1.0"
+  },
+  "candidate_manifest_sha256": "871ce04fa18c7e199880c96f277737e8b74b3ad7e18df5e0e0856fe80e52b6b5",
+  "empirical_check": {
+    "gains": 18,
+    "p_value": 1.0,
+    "reasons": [
+      "empirical_verdict_not_pass",
+      "empirical_regression_veto",
+      "empirical_confidence_not_met",
+      "retained_probe_missing_or_regressed"
+    ],
+    "regressions": 18,
+    "source_sha256": "f71be52c2b94b94fe3abc4f334fca2260bca85ec4645e5f7782e4e30dcb23ec7",
+    "valid": false,
+    "verdict": "BLOCK"
+  },
+  "formal_checks": [
+    {
+      "claim_boundary": "That continuity has been measured correctly in a deployed system.",
+      "obligation_id": "continuity-veto",
+      "reasons": [],
+      "receipt_sha256": "fddc2cc59c87eff9c11c3991ce6d44064c92f7f9168b8ecd80a4758f090be1db",
+      "source_sha256": "0c347a83026eeaa43534e438fc3321d6f2f069c3f77b0f4feadac92c84763496",
+      "theorem": "Salience.score_veto_of_continuity_zero",
+      "valid": true
+    }
+  ],
+  "policy": {
+    "confidence_alpha": 0.05,
+    "minimum_clean_gains": 6,
+    "require_local_gpu_evidence": true,
+    "require_machine_checked_formal": true,
+    "require_retained_probe": true,
+    "require_zero_regressions": true,
+    "schema_version": "1.0"
+  },
+  "reasons": [
+    "empirical_verdict_not_pass",
+    "empirical_regression_veto",
+    "empirical_confidence_not_met",
+    "retained_probe_missing_or_regressed"
+  ],
+  "receipt_kind": "foundry-admission",
+  "receipt_sha256": "83faec010a0d44a55aacfe83de154d5959e8f7c18a7991392c1fc3598ba52325",
+  "schema_version": "1.0",
+  "verdict": "BLOCK"
+}

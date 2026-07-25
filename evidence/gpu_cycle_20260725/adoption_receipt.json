@@ -1,0 +1,15 @@
+{
+  "backplane_card_id": "semantic.global-anchor-v1",
+  "backplane_execution_sha256": "3efc068a26b4f212992a38ff7b654948e790eec3cefe86a3c2da7526b9d4341d",
+  "backplane_package_sha256": "ca52fe635195b2648c3511080146b8fe990340a84ce78447da21e5ef0179b7f2",
+  "backplane_stack_digest_sha256": "6bd91eca1db42294dbbf939dbfeea81fee635fd0bbefef820652264d8530ea81",
+  "current_artifact_sha256": "a93cb749a572c53f48ba387f163162ad717064eb5ae9b186f0346a228f15d361",
+  "current_baseline_id": "semantic.global-anchor-secure-v1",
+  "deployment_class": "local-gpu",
+  "foundry_decision_sha256": "52fd2a500186abd6ca4e9ced2a9991cd4a03a3867cade82b030aff1f272c6310",
+  "previous_baseline_id": "fastcontext.base.frozen-v0",
+  "receipt_kind": "foundry-adoption",
+  "receipt_sha256": "4e745b9e63fdd4772a45877f68d36d68a79b7fa7a3625198dc948fabf93a2293",
+  "schema_version": "1.0",
+  "verdict": "ADOPTED"
+}

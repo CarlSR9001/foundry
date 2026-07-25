@@ -1,0 +1,459 @@
+{
+  "bank": {
+    "grade_events_sha256": null,
+    "sha256": "83797d8aff68690aa058c8a75200d20f952d64488d02c9eb837dc26acff48d3a",
+    "status_counts": {
+      "promoted": 38
+    }
+  },
+  "generated_at": "2026-07-25T22:35:02.259217+00:00",
+  "grade_runs": {
+    "baseline": {
+      "evaluation_output_sha256": "f14cd0e53e895d5fe811acc1fdade8d8b64afe906f9b3e71fd82af0166f4d264",
+      "infrastructure": "local_gpu",
+      "model_revision": "bd530b8e1f9a59b12e77061d9fe1e018f6eabe42",
+      "source_class": "historical-local-gpu-weight-only-negative-control"
+    },
+    "candidate": {
+      "artifact_sha256": "87924511f462201e947608dfa3313c0833b87a3e687a4f12e1d7a9fce088be64",
+      "evaluation_output_sha256": "8f3d0a6d0c2f86326090d898c9397e2459d0f840bb4548e3c8a492fda40e1ddb",
+      "infrastructure": "local_gpu",
+      "source_class": "historical-local-gpu-weight-only-negative-control",
+      "source_receipt_sha256": "d595a359ad7407828022983621b8d9c08a5842daf2c3dea005f3126e747aa54b"
+    }
+  },
+  "paired_evidence": {
+    "by_domain": {
+      "semantic-retained": {
+        "gains": 0,
+        "items": 18,
+        "regressions": 18,
+        "ties": 0
+      },
+      "semantic-target": {
+        "gains": 18,
+        "items": 20,
+        "regressions": 0,
+        "ties": 2
+      }
+    },
+    "exact_mcnemar_two_sided_p": 1.0,
+    "gains": 18,
+    "item_set_sha256": "64045921b13dadd83d68132df35fccfc18556254e2e0b50a8f38953bae354b05",
+    "items": 38,
+    "items_detail": [
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-04fb2eb936aa7ca42d3a21ca",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-083d40d8b85cbc5b6ffb71d5",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-08a67654edbc01bd646b2597",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-17388386dc5ea227d6d72830",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-1eb152f029b6ef43dd9a5546",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-1fb5a239d54f48411e6a34e4",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-2163d61c0c4189ce353bd539",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-23444e4965399c6e72bff3ff",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-2c824116c4cbc425b6be6ab9",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-37136f410877cff294df96b7",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-3aad1f84e7387d145fc169b8",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-3e4efa51e0891f1a6dd9d88e",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-49388fa4ec6c33131f7c3586",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-4be634e9f4c4aff981868578",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-53c214f24994edd9cc63e278",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-575e57828bd3e67dd8140a1d",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-58a6ac3dbf67c7a910e80c00",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-59417d0381cec7beec34dff7",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-5ab538958e7f4d17c35baa06",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-64b61fee64fff2e341dfa6b6",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-6ffbb79fbc16c9d2817a3cd3",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-7423865d28ad2dbfffbdb379",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-7bfc45a746e18459a557e903",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-7e1409c7f9f7927a52a08a5d",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-826d6d3e547de29b75e8efed",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-85889e04fcd3c6ab7764fac7",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-8b4feb2bcba3c2817139f348",
+        "outcome": "gain"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-8cb6522f25c22b08871a0113",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-a09baeda91c255fb81e63316",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-a215b9d4f7e105d63c3eb4f4",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-aeef3d021d50cfc556a44212",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-bfdf6f89ea5d4ffe515b19cc",
+        "outcome": "regression"
+      },
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "semantic-retained",
+        "item_id": "sem-c5b409da797f327642af9414",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-c8f15d4acae4cc4df77f79ed",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-e22ececaac3dfd263dd94e2b",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-ea0384894d5ec91c9d3a17f7",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": false,
+        "domain": "semantic-target",
+        "item_id": "sem-f20c2c15873b81a77fb80357",
+        "outcome": "tie"
+      },
+      {
+        "baseline": true,
+        "candidate": true,
+        "domain": "semantic-target",
+        "item_id": "sem-fb37d26b712d1bb85619bdff",
+        "outcome": "tie"
+      }
+    ],
+    "regression_reliability": [
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-083d40d8b85cbc5b6ffb71d5",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-2163d61c0c4189ce353bd539",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-2c824116c4cbc425b6be6ab9",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-37136f410877cff294df96b7",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-4be634e9f4c4aff981868578",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-53c214f24994edd9cc63e278",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-58a6ac3dbf67c7a910e80c00",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-59417d0381cec7beec34dff7",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-64b61fee64fff2e341dfa6b6",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-7e1409c7f9f7927a52a08a5d",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-826d6d3e547de29b75e8efed",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-85889e04fcd3c6ab7764fac7",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-8cb6522f25c22b08871a0113",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-a09baeda91c255fb81e63316",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-a215b9d4f7e105d63c3eb4f4",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-aeef3d021d50cfc556a44212",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-bfdf6f89ea5d4ffe515b19cc",
+        "reliability": null
+      },
+      {
+        "classification": "unknown",
+        "domain": "semantic-retained",
+        "item_id": "sem-c5b409da797f327642af9414",
+        "reliability": null
+      }
+    ],
+    "regressions": 18,
+    "resolution": {
+      "additional_clean_discriminators_needed_if_current_outcomes_were_clean": 0,
+      "additional_clean_wins_needed_if_current_regressions_persist": 15,
+      "alpha": 0.05,
+      "best_case_p_if_observed_discordants_were_all_clean": 2.9103830456733704e-11,
+      "minimum_clean_discordant_wins": 6,
+      "observed_discordant_items": 36
+    },
+    "ties": 2
+  },
+  "policy": {
+    "confidence_alpha": 0.05,
+    "max_noisy_regressions": 1,
+    "max_regressions": 0,
+    "min_gains": 6,
+    "regression_policy": "strict",
+    "reliability_min_observations": 3,
+    "require_retained_probe": true,
+    "stable_flip_rate": 0.05
+  },
+  "reasons": [
+    "18 regression(s) exceed the policy limit of 0"
+  ],
+  "retained_probe": {
+    "base_verified": 18,
+    "candidate_verified": 0,
+    "delta": -18,
+    "items": 18,
+    "no_regression": false
+  },
+  "schema_version": 1,
+  "systems": {
+    "baseline": "fastcontext.base.frozen-v0",
+    "candidate": "semantic.global-anchor-weight-only-v1"
+  },
+  "verdict": "BLOCK"
+}

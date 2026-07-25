@@ -1,0 +1,10 @@
+{
+  "backplane_card_id": "semantic.global-anchor-v1",
+  "backplane_package_sha256": "ca52fe635195b2648c3511080146b8fe990340a84ce78447da21e5ef0179b7f2",
+  "candidate_artifact_sha256": "a93cb749a572c53f48ba387f163162ad717064eb5ae9b186f0346a228f15d361",
+  "candidate_id": "semantic.global-anchor-secure-v1",
+  "deployment_class": "local-gpu",
+  "expected_stack_digest_sha256": "6bd91eca1db42294dbbf939dbfeea81fee635fd0bbefef820652264d8530ea81",
+  "foundry_decision_sha256": "52fd2a500186abd6ca4e9ced2a9991cd4a03a3867cade82b030aff1f272c6310",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,59 @@
+{
+  "authority_boundary": {
+    "backplane": "is not authorized until this receipt is PASS",
+    "foundry": "combines vetoes; it does not manufacture either verdict",
+    "saliencelean": "proves only the declared formal obligations",
+    "whetstone": "judges only the declared paired evaluation cohort"
+  },
+  "candidate": {
+    "artifact_distribution": "local-private",
+    "artifact_sha256": "a93cb749a572c53f48ba387f163162ad717064eb5ae9b186f0346a228f15d361",
+    "baseline_id": "fastcontext.base.frozen-v0",
+    "candidate_id": "semantic.global-anchor-secure-v1",
+    "claim_boundary": "This admission covers one base model, adapter, seed, strict router, and frozen 38-item local cohort. It does not establish broad autonomy, recursive self-improvement, or general intelligence.",
+    "evaluation_cohort_sha256": "64045921b13dadd83d68132df35fccfc18556254e2e0b50a8f38953bae354b05",
+    "intended_scope": "Enable the same private operator only through an exact caller-owned typed envelope while preserving non-target behavior.",
+    "intervention_class": "runtime-system",
+    "required_formal_obligations": [
+      "continuity-veto"
+    ],
+    "schema_version": "1.0"
+  },
+  "candidate_manifest_sha256": "aa808bc71efc0104c054aa02831dc37cfef992dc19eca616f8f13256ec5746ae",
+  "empirical_check": {
+    "gains": 18,
+    "p_value": 7.62939453125e-06,
+    "reasons": [],
+    "regressions": 0,
+    "source_sha256": "3684b9fe8505691f5d044d1db718b7fb0c5ab2ef913512b90d26bac13471d539",
+    "valid": true,
+    "verdict": "PASS"
+  },
+  "formal_checks": [
+    {
+      "claim_boundary": "That continuity has been measured correctly in a deployed system.",
+      "obligation_id": "continuity-veto",
+      "reasons": [],
+      "receipt_sha256": "fddc2cc59c87eff9c11c3991ce6d44064c92f7f9168b8ecd80a4758f090be1db",
+      "source_sha256": "0c347a83026eeaa43534e438fc3321d6f2f069c3f77b0f4feadac92c84763496",
+      "theorem": "Salience.score_veto_of_continuity_zero",
+      "valid": true
+    }
+  ],
+  "policy": {
+    "confidence_alpha": 0.05,
+    "minimum_clean_gains": 6,
+    "require_local_gpu_evidence": true,
+    "require_machine_checked_formal": true,
+    "require_retained_probe": true,
+    "require_zero_regressions": true,
+    "schema_version": "1.0"
+  },
+  "reasons": [
+    "all required formal obligations and the paired empirical gate cleared"
+  ],
+  "receipt_kind": "foundry-admission",
+  "receipt_sha256": "52fd2a500186abd6ca4e9ced2a9991cd4a03a3867cade82b030aff1f272c6310",
+  "schema_version": "1.0",
+  "verdict": "PASS"
+}

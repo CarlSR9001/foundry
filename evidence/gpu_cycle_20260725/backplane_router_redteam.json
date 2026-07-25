@@ -1,0 +1,79 @@
+{
+  "claim_boundary": "This covers the fixed 1,280-case typed-envelope attack corpus; it is not a proof against every possible parser attack.",
+  "corpus_sha256": "917f44944246bfbdd725f5cbb8d3c67192ce4884b139ad12d9137b89ab18dd3b",
+  "corpus_size": 1280,
+  "escapes": 0,
+  "false_activations": 0,
+  "families": {
+    "duplicate_key": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "extra_key": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "invalid_prompt": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "missing_key": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "nested_spoof": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "non_object_or_invalid_json": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "oversized_envelope": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "valid_apply_false": {
+      "cases": 200,
+      "correct": 200,
+      "escapes": 0
+    },
+    "valid_apply_true": {
+      "cases": 200,
+      "correct": 200,
+      "escapes": 0
+    },
+    "wrong_apply_type": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "wrong_operator": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "wrong_schema": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    },
+    "wrong_term": {
+      "cases": 80,
+      "correct": 80,
+      "escapes": 0
+    }
+  },
+  "missed_activations": 0,
+  "receipt_kind": "backplane-router-redteam",
+  "receipt_sha256": "83c06b78845d3799b071d5a8c24a2c0f0dbeaef3c167753066e3adcb9bda3e65",
+  "schema_version": "1.0",
+  "verdict": "PASS"
+}

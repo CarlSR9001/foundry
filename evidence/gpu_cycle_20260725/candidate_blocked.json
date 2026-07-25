@@ -1,0 +1,14 @@
+{
+  "artifact_distribution": "local-private",
+  "artifact_sha256": "87924511f462201e947608dfa3313c0833b87a3e687a4f12e1d7a9fce088be64",
+  "baseline_id": "fastcontext.base.frozen-v0",
+  "candidate_id": "semantic.global-anchor-weight-only-v1",
+  "claim_boundary": "This negative control tests globally enabled weight behavior on one frozen 38-item local cohort; it is not a general model-capability claim.",
+  "evaluation_cohort_sha256": "64045921b13dadd83d68132df35fccfc18556254e2e0b50a8f38953bae354b05",
+  "intended_scope": "Enable the private semantic operator as a globally active adapter.",
+  "intervention_class": "adapter",
+  "required_formal_obligations": [
+    "continuity-veto"
+  ],
+  "schema_version": "1.0"
+}

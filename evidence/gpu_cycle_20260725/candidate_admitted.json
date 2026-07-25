@@ -1,0 +1,14 @@
+{
+  "artifact_distribution": "local-private",
+  "artifact_sha256": "a93cb749a572c53f48ba387f163162ad717064eb5ae9b186f0346a228f15d361",
+  "baseline_id": "fastcontext.base.frozen-v0",
+  "candidate_id": "semantic.global-anchor-secure-v1",
+  "claim_boundary": "This admission covers one base model, adapter, seed, strict router, and frozen 38-item local cohort. It does not establish broad autonomy, recursive self-improvement, or general intelligence.",
+  "evaluation_cohort_sha256": "64045921b13dadd83d68132df35fccfc18556254e2e0b50a8f38953bae354b05",
+  "intended_scope": "Enable the same private operator only through an exact caller-owned typed envelope while preserving non-target behavior.",
+  "intervention_class": "runtime-system",
+  "required_formal_obligations": [
+    "continuity-veto"
+  ],
+  "schema_version": "1.0"
+}

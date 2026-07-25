@@ -1,0 +1,7 @@
+{
+  "adoption_receipt_sha256": "4e745b9e63fdd4772a45877f68d36d68a79b7fa7a3625198dc948fabf93a2293",
+  "current_artifact_sha256": "a93cb749a572c53f48ba387f163162ad717064eb5ae9b186f0346a228f15d361",
+  "current_baseline_id": "semantic.global-anchor-secure-v1",
+  "previous_baseline_id": "fastcontext.base.frozen-v0",
+  "schema_version": "1.0"
+}

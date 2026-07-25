@@ -1,0 +1,40 @@
+{
+  "claim_boundary": "This admission covers one base model, adapter, seed, strict router, and frozen 38-item local cohort. It does not establish broad autonomy, recursive self-improvement, or general intelligence.",
+  "closure": {
+    "adoption_verdict": "ADOPTED",
+    "backplane_status": "completed",
+    "candidate_id": "semantic.global-anchor-secure-v1",
+    "foundry_verdict": "PASS",
+    "next_baseline": "semantic.global-anchor-secure-v1",
+    "saliencelean_verdict": "PASS",
+    "whetstone_verdict": "PASS"
+  },
+  "document_sha256": {
+    "adoption_receipt.json": "e87f880fc409361dbfdb2189c54a63e5d05ed6360ebeffc04970edc2ac57e4af",
+    "backplane_adapter_execution.json": "3efc068a26b4f212992a38ff7b654948e790eec3cefe86a3c2da7526b9d4341d",
+    "backplane_base_execution.json": "978b716c8c2c1f124412321aa0287f3c7215cf325f29b88fba8c6274e3bd20b0",
+    "backplane_card_commitment.json": "5a4098030d8e2bbd7b27ebb3b1142171269a0d7e51ecc91cf14e14db1bb90532",
+    "backplane_card_manifest.json": "5f0f00e810f15dc334fe9be69c36fe9720c0dff2b79b428857d3bb1202f47609",
+    "backplane_router_redteam.json": "38a3b195c76752f71c7fe05543f7629a14908f74c65b8856f88d646fefdab265",
+    "baseline_state.json": "bba405090b4e0346f8c72bf21cadcad85325a779a94e27eed1671eb0ded5852f",
+    "candidate_admitted.json": "aa808bc71efc0104c054aa02831dc37cfef992dc19eca616f8f13256ec5746ae",
+    "candidate_blocked.json": "871ce04fa18c7e199880c96f277737e8b74b3ad7e18df5e0e0856fe80e52b6b5",
+    "deployment_manifest.json": "5158ad3e5e46d1a7bc6b461760b822e9b3ee949c217f98e558d6ecbdb9603e1a",
+    "formal_receipt.json": "0c347a83026eeaa43534e438fc3321d6f2f069c3f77b0f4feadac92c84763496",
+    "foundry_block.json": "ac9c2e7b52f2e31154b7e55103e3740a250c34f49e85bf70f3f41d2ad723d7d5",
+    "foundry_pass.json": "0419941c8d03d4c2a73f4c7206ff6c151f822139d4ad6d22d1ba9800d222a292",
+    "gpu_evaluation.json": "72e4531278d0846220b375495b15ecddefb5b49f9cdc44447aecd26eae7a347c",
+    "whetstone_block.json": "f71be52c2b94b94fe3abc4f334fca2260bca85ec4645e5f7782e4e30dcb23ec7",
+    "whetstone_pass.json": "3684b9fe8505691f5d044d1db718b7fb0c5ab2ef913512b90d26bac13471d539"
+  },
+  "evidence_class": "local_gpu_private_artifact_path_free_receipts",
+  "negative_control": {
+    "candidate_id": "semantic.global-anchor-weight-only-v1",
+    "deployment_attempted": false,
+    "foundry_verdict": "BLOCK",
+    "whetstone_verdict": "BLOCK"
+  },
+  "receipt_kind": "foundry-private-artifact-gpu-cycle",
+  "receipt_sha256": "580ee395b914ba9cc47867df91415ae6756a8f04ed3d65a046b3c778f09c279c",
+  "schema_version": "1.0"
+}

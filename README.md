@@ -28,6 +28,10 @@ The product site and interactive control-surface demo are intended for
 - A polished public control-surface demo with explicit BLOCK and closure paths.
 - Tests for receipt tampering, identity substitution, regression vetoes,
   missing formal obligations, GPU provenance, and adoption.
+- A publication-audited local GPU cycle in `evidence/gpu_cycle_20260725/`:
+  the weight-only negative control remained `BLOCK` at 18 gains / 18
+  regressions, while the strict-envelope system reached 18 / 0, executed in
+  Backplane, and was recorded as the next baseline.
 
 ## Quick start
 
@@ -49,6 +53,12 @@ foundry serve --port 8787
 ```
 
 Then open `http://127.0.0.1:8787`.
+
+Verify the public GPU evidence and every cross-product identity link:
+
+```powershell
+python scripts\verify_gpu_cycle.py
+```
 
 ## Admission
 

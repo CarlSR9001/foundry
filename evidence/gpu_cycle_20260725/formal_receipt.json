@@ -1,0 +1,56 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "certificate_source_sha256": "37d3a98048d23664b4adb2ad8c213188ce711366b208c8898c2a4fee73ca23c5",
+  "claim": "Zero continuity forces the formal salience score to zero.",
+  "claim_boundary": "That continuity has been measured correctly in a deployed system.",
+  "compiler": {
+    "diagnostic_sha256": "cfce7792e552fe7d7903ce927cdd19952f51b6db48d229d7cdd8f6301d63dccf",
+    "exit_code": 0,
+    "timed_out": false
+  },
+  "diagnostic": "machine_checked",
+  "execution_boundary": "Fixed templates only. The service never compiles caller-supplied Lean source.",
+  "obligation": {
+    "claim_scope": "foundry-admission-policy",
+    "kind": "continuity_veto",
+    "obligation_id": "continuity-veto",
+    "parameters": {},
+    "schema_version": "1.0"
+  },
+  "obligation_sha256": "0f886cbe5b86a1667583484172b728c5b0c0e83cc5d088ff8ffd58daf6107709",
+  "provenance": {
+    "git_commit": "048026be0f1a159e9101be6d9d372c628cb3e70c",
+    "git_dirty": false,
+    "lake_manifest_sha256": "f440297d6704c39d707fff14641ca146cc50ac18e0f2587cc5101e091733e7e1",
+    "lean_toolchain": "leanprover/lean4:v4.33.0-rc1",
+    "lean_toolchain_sha256": "62c2d9c0fc1ec4c67e151c11eff41ca004ef38e179cf9476c230406e6defedef",
+    "library_sources": {
+      "SalienceLean.lean": "67fb0e93638c7702803d891686b0fac65c6cbb188fc81c3ffa5c0ea05c8c7a4e",
+      "SalienceLean/Basic.lean": "c53a61c8caeb745ea76424ebc40d2aad1b84855c2feb0deaa2ee95e2e6417365",
+      "SalienceLean/Forte.lean": "9789a85d33e55b3bd1ac1f5405e2e41ec3a7f03dbd0d3af7e84052b20a264a24"
+    },
+    "prover_sources": {
+      "src/saliencelean_prover/__init__.py": "dd3645821e1d0fd3faf4ae0840ddf1f8c9a962544638c36d48265012dbc52a1b",
+      "src/saliencelean_prover/cli.py": "79a912738299e09375e1d779071b1fe421f39c3cd7c6c976f2287e517f379e20",
+      "src/saliencelean_prover/models.py": "66860f54c3f8b9ccaede48eb38404a53a37112ac78cfd18951c8738913d95219",
+      "src/saliencelean_prover/runner.py": "2a2f869ae217c8914ce57236d18ddf44ef964f161b240f6a36bf7ada3b5981be",
+      "src/saliencelean_prover/service.py": "d8a1cfce77b7e931732b2b9fd151f9a48c26dead0446cc3241b02b0098b870d1",
+      "src/saliencelean_prover/templates.py": "b448cecd1b2175589f34fb3d379a6433d226ffeb25d8651773ab1a4b9bd64315"
+    }
+  },
+  "receipt_kind": "saliencelean-proof",
+  "receipt_sha256": "fddc2cc59c87eff9c11c3991ce6d44064c92f7f9168b8ecd80a4758f090be1db",
+  "schema_version": "1.0",
+  "theorem": "Salience.score_veto_of_continuity_zero",
+  "unknown_axioms": [],
+  "verdict": "PASS"
+}

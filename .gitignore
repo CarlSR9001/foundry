@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+app/dist/
+app/node_modules/
+output/
+work/
+private_evidence/
+secrets/
+*.pem
+*.sqlite3

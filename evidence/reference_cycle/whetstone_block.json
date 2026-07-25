@@ -1,0 +1,137 @@
+{
+  "bank": {
+    "grade_events_sha256": null,
+    "sha256": "4fd1b3e47288d9d19032b00b21e569ad29aa783ed9a215f83bef69c394816ca0",
+    "status_counts": {
+      "promoted": 8
+    }
+  },
+  "generated_at": "2026-07-25T21:43:47.082358+00:00",
+  "grade_runs": {
+    "baseline": {
+      "fixture": "public-controller",
+      "infrastructure": "cpu_fixture"
+    },
+    "candidate": {
+      "artifact_sha256": "118f5f0d2715548604adeffdffd9b520104d4f273ed8bcfa662358c1810dc6d0",
+      "fixture": "public-controller",
+      "infrastructure": "cpu_fixture"
+    }
+  },
+  "paired_evidence": {
+    "by_domain": {
+      "foundry-controller": {
+        "gains": 7,
+        "items": 8,
+        "regressions": 1,
+        "ties": 0
+      }
+    },
+    "exact_mcnemar_two_sided_p": 0.0703125,
+    "gains": 7,
+    "item_set_sha256": "350e45dac8d52d50635f31d077e8958ee6008ae8019d5111737d05fa94637e46",
+    "items": 8,
+    "items_detail": [
+      {
+        "baseline": true,
+        "candidate": false,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-00",
+        "outcome": "regression"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-01",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-02",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-03",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-04",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-05",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-06",
+        "outcome": "gain"
+      },
+      {
+        "baseline": false,
+        "candidate": true,
+        "domain": "foundry-controller",
+        "item_id": "public-controller-07",
+        "outcome": "gain"
+      }
+    ],
+    "regression_reliability": [
+      {
+        "classification": "unknown",
+        "domain": "foundry-controller",
+        "item_id": "public-controller-00",
+        "reliability": null
+      }
+    ],
+    "regressions": 1,
+    "resolution": {
+      "additional_clean_discriminators_needed_if_current_outcomes_were_clean": 0,
+      "additional_clean_wins_needed_if_current_regressions_persist": 1,
+      "alpha": 0.05,
+      "best_case_p_if_observed_discordants_were_all_clean": 0.0078125,
+      "minimum_clean_discordant_wins": 6,
+      "observed_discordant_items": 8
+    },
+    "ties": 0
+  },
+  "policy": {
+    "confidence_alpha": 0.05,
+    "max_noisy_regressions": 1,
+    "max_regressions": 0,
+    "min_gains": 6,
+    "regression_policy": "strict",
+    "reliability_min_observations": 3,
+    "require_retained_probe": true,
+    "stable_flip_rate": 0.05
+  },
+  "reasons": [
+    "1 regression(s) exceed the policy limit of 0"
+  ],
+  "retained_probe": {
+    "base_verified": 8,
+    "candidate_verified": 8,
+    "delta": 0,
+    "items": 8,
+    "no_regression": true
+  },
+  "schema_version": 1,
+  "systems": {
+    "baseline": "foundry.reference-empty-v0",
+    "candidate": "foundry.reference-tool-v1"
+  },
+  "verdict": "BLOCK"
+}

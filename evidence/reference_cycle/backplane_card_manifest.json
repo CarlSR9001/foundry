@@ -1,0 +1,31 @@
+{
+  "budget": {
+    "max_delta_norm": 0.08,
+    "max_latency_ms": 250,
+    "max_state_bytes": 1048576
+  },
+  "capabilities": [
+    "exact-compute"
+  ],
+  "compatible_models": [
+    "*"
+  ],
+  "id": "foundry.reference-tool",
+  "kind": "tool",
+  "name": "Foundry admitted exact-compute reference",
+  "phases": [
+    "before"
+  ],
+  "priority": 50,
+  "publisher": "Cyberelf Labs",
+  "reads": [
+    "CONTROL"
+  ],
+  "schema_version": "1.0",
+  "state_scope": "request",
+  "version": "1.0.0",
+  "writes": [
+    "OUTPUT",
+    "EVENT"
+  ]
+}

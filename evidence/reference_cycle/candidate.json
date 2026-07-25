@@ -1,0 +1,14 @@
+{
+  "artifact_distribution": "public",
+  "artifact_sha256": "118f5f0d2715548604adeffdffd9b520104d4f273ed8bcfa662358c1810dc6d0",
+  "baseline_id": "foundry.reference-empty-v0",
+  "candidate_id": "foundry.reference-tool-v1",
+  "claim_boundary": "This public fixture proves orchestration, veto, signing, execution, and adoption mechanics; it is not neural inference evidence.",
+  "evaluation_cohort_sha256": "350e45dac8d52d50635f31d077e8958ee6008ae8019d5111737d05fa94637e46",
+  "intended_scope": "Add one bounded exact-compute card to the public controller fixture.",
+  "intervention_class": "tool",
+  "required_formal_obligations": [
+    "continuity-veto"
+  ],
+  "schema_version": "1.0"
+}

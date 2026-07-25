@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cyberelf-foundry"
+version = "0.1.0"
+description = "Fail-closed orchestration for formal, empirical, and runtime capability gates."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "Cyberelf Labs" }]
+dependencies = ["pydantic>=2.8,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.2"]
+
+[project.scripts]
+foundry = "foundry_control.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/foundry_control"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

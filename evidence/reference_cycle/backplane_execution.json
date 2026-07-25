@@ -1,0 +1,35 @@
+{
+  "backend": "evidence",
+  "batch_size": 1,
+  "card_stack": [
+    "foundry.reference-tool"
+  ],
+  "created_at": "2026-07-25T21:43:47.525638Z",
+  "events": [
+    {
+      "action": "exact-compute",
+      "card": "foundry.reference-tool",
+      "expression": "(19 * 23) + 5"
+    }
+  ],
+  "gpu_memory_bytes": null,
+  "latency_ms": 0.237,
+  "limitation_notes": [
+    "Deterministic control-plane backend; no neural inference.",
+    "Use TransformersBackend or VLLMBackend for model execution."
+  ],
+  "model": "control-plane-sandbox",
+  "queue_ms": 0.0,
+  "receipt_id": "rcpt_dbbf2365a51b40a1b6ada11b8cf386c1",
+  "request_digest_sha256": "453fb28f2ff205fd64a685a8608df6ce7783a243b3c4bbc590250212c026bb08",
+  "request_id": "foundry-reference-adoption",
+  "response_digest_sha256": "9fcdaa3a777b055ffcf88ecaecdad8db5d26b58bd5ca7a4aa4f621b33a27dbaa",
+  "schema_version": "1.0",
+  "stack_digest_sha256": "7e3fb0956efad726db7afd0f80d8f78df367e6e87e7050347958351e4cce59a5",
+  "status": "completed",
+  "tenant_id": "foundry-reference",
+  "token_usage": {
+    "input_tokens": 6,
+    "output_tokens": 7
+  }
+}

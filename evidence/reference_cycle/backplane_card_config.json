@@ -1,0 +1,4 @@
+{
+  "implementation": "safe_calculate",
+  "maximum_expression_bytes": 120
+}
